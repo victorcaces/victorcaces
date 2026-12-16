@@ -12,7 +12,7 @@ Soy Magíster en Gestión y Políticas Públicas por la Universidad de Chile.
 
 Enseño hace más de quince años. He diseñado programas de asignaturas universitarias y he trabajado con simulación clínica en reanimación avanzada. Enseño reanimación cardiopulmonar básica a equipos de salud y a personas de otras áreas, de distintas edades.
 
-Terminé la Licenciatura en Ciencias y Artes Musicales en la PUCV. De ahí vienen las herramientas de música que publico en este perfil. Las programo con asistencia de IA.
+Gracias a mi formación como Licenciado en Ciencias y Artes Musicales en la PUCV construyo las herramientas de música que publico en este perfil. Las programo con asistencia de IA.
 
 ## Herramientas publicadas
 
