@@ -30,7 +30,7 @@ Gracias a mi formación como Licenciado en Ciencias y Artes Musicales en la PUCV
 
 ## Herramientas que uso
 
-Python · Power BI · Tableau · QGIS · IBM Cognos · Google Apps Script · VS Code
+Python · Power BI · Tableau · QGIS · Google Apps Script · VS Code
 
 ## Formación
 
