@@ -26,6 +26,7 @@ Gracias a mi formación como Licenciado en Ciencias y Artes Musicales en la PUCV
 - **Datos en salud:** tableros de seguimiento, indicadores de gestión y visualización territorial (SIG) en una red prehospitalaria.
 - **Educación:** diseño de programas de asignaturas, simulación clínica en reanimación avanzada y enseñanza de RCP básica a equipos de salud y a la comunidad.
 - **Música:** material didáctico de teoría y armonía.
+- **Reanimación cardiopulmonar:** enseño RCP para distintos grupos de personas y edades desde el año 2006.
 
 ## Herramientas que uso
 
