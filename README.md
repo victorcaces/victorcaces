@@ -6,7 +6,7 @@ Publico aquí lo que he construido, para compartirlo y aprender de quienes contr
 
 Llevo veinte años en la atención prehospitalaria. Conozco la ambulancia, la regulación médica y la supervisión de equipos. Esa experiencia es la que hoy me permite validar, asesorar y auditar con pensamiento crítico.
 
-Estoy a cargo del Control de Gestión de la Red SAMU del Servicio de Salud Viña del Mar–Quillota–Petorca. Trabajo con los datos estadísticos, operativos y presupuestarios de la Red.
+Trabajo con los datos estadísticos, operativos y presupuestarios de la Red de Atención Prehospitalaria en la región de Valparaíso, Chile.
 
 Soy Magíster en Gestión y Políticas Públicas por la Universidad de Chile.
 
